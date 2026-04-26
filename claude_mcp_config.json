@@ -1,0 +1,15 @@
+{
+  "_comment": "Reference snippet. scripts/setup.mjs merges this automatically into Claude config.",
+  "mcpServers": {
+    "meta-ads-analytics": {
+      "command": "node",
+      "args": ["<ABSOLUTE_PATH>/meta-ads-analytics/mcp-server/dist/index.js"],
+      "env": {
+        "META_ADS_TOKEN": "<YOUR_SYSTEM_USER_TOKEN>",
+        "META_GRAPH_API_VERSION": "v23.0",
+        "META_ADS_DEFAULT_ACCOUNT_ID": "act_1234567890"
+      }
+    }
+  }
+}
+
